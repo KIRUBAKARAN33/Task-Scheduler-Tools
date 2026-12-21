@@ -74,7 +74,7 @@ Task-Scheduler-Tool/
 
 ## Output Screenshots
 
-Project output screenshots are available in the `outputscreenshots` folder.
+Project output screenshots are available in the `output 1,2&3` folder.
 
 ## Conclusion
 
